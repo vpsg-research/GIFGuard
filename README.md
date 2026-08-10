@@ -9,7 +9,7 @@
 </div>
 
 ## 📰 News
-* **[2026-03]** Our paper was accepted to ACM International Conference on Multimedia 2026 **(MM 2026)**!  🎉
+* **[2026-07]** Our paper was accepted to ACM International Conference on Multimedia 2026 **(MM 2026)**!  🎉
 
 
 ## ✨ Highlights
