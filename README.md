@@ -4,7 +4,7 @@
 </div>
 <div align="center">
 <br>
-<a href="[https://arxiv.org/abs/2604.26519](https://arxiv.org/abs/2604.26519v2)"><img src="https://img.shields.io/badge/arXiv-<Paper>-red.svg" alt="Paper"></a>
+<a href="https://arxiv.org/abs/2604.26519v2"><img src="https://img.shields.io/badge/arXiv-<Paper>-red.svg" alt="Paper"></a>
 
 </div>
 
@@ -19,7 +19,7 @@
 * **📊 GIFfaces Dataset:** We construct GIFfaces, the first large-scale benchmark dataset for proactive face forensics in GIFs, containing 50,000 samples. This dataset bridges the data scarcity in GIF forensic research.
 
 ## 📖 Introduction
-This is the official repository for the MM 2026 paper *"[GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking]([https://arxiv.org/abs/2604.26519](https://arxiv.org/abs/2604.26519v2))"*.
+This is the official repository for the MM 2026 paper *"[GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking](https://arxiv.org/abs/2604.26519v2)"*.
 
 
 <div align="center"> 
