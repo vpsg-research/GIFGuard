@@ -136,7 +136,7 @@ If you find our work useful in your research, please consider citing:
 ```bibtex
 @inproceedings{che2026gifguard,
   author = {Che, Shupeng and Guo, Zhiqing and Miao, Changtao and Ma, Dan and Yang, Gaobo},
-  title = {{GIFGuard}: Proactive Forensics against Deepfakes in Facial {GIFs} via Spatiotemporal Watermarking},
+  title = {GIFGuard: Proactive Forensics against Deepfakes in Facial GIFs via Spatiotemporal Watermarking},
   year = {2026},
   isbn = {9798400722134},
   publisher = {Association for Computing Machinery},
