@@ -128,3 +128,23 @@ python test.py
 </div>
 
 > **Fig. 5: Visualization results of GIFGuard.** The examples demonstrate the high visual fidelity of the watermarked frames and the framework's robust defense against mixed attacks, ranging from signal-level distortions to semantic deepfakes.
+>
+> ## 📚 Citation
+
+If you find our work useful in your research, please consider citing:
+
+```bibtex
+@inproceedings{che2026gifguard,
+  author = {Che, Shupeng and Guo, Zhiqing and Miao, Changtao and Ma, Dan and Yang, Gaobo},
+  title = {{GIFGuard}: Proactive Forensics against Deepfakes in Facial {GIFs} via Spatiotemporal Watermarking},
+  year = {2026},
+  isbn = {9798400722134},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3767308.3836167},
+  doi = {10.1145/3767308.3836167},
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  location = {Rio de Janeiro, Brazil},
+  series = {MM '26}
+}
+```
